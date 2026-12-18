@@ -1,3 +1,5 @@
+<img align="right" src="https://count.getloli.com/get/@:malakhub?theme=moebooru">
+
 # 💫 Hi, I'm Malak <img src="/little-cat.webp" alt="Hi" width="70" /> 
 👩🏻‍💻 Software Engineer sharing about my journey and learning in tech<br>👩🏻‍🎓 Computer engineering Second-year student at Helwan University<br>🎨 Making videos about studying and helping others learn<br>🌷 #learninginpublic<br>💭 Currently learning about data science!
 
