@@ -1,7 +1,16 @@
 <img align="right" src="https://count.getloli.com/get/@:malakhub?theme=moebooru">
 
-# 💫 Hi, I'm Malak <img src="/little-cat.webp" alt="Hi" width="70" /> 
-👩🏻‍💻 Software Engineer sharing about my journey and learning in tech<br>👩🏻‍🎓 Computer engineering Second-year student at Helwan University<br>🎨 Making videos about studying and helping others learn<br>🌷 #learninginpublic<br>💭 Currently learning about data science!
+# ⪩ ⪨ ꠹ Hi, I'm Malak <img src="/little-cat.webp" alt="Hi" width="70" /> 
+
+<p align="center">
+  <a href="https://github.com/malakhub">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&weight=500&pause=1000&color=D99FFF&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I'm+Malak+from+Cairo%2C+Egypt+%F0%9F%92%97;Software+Engineer+sharing+about+my+journey+and+learning+in+tech+%F0%9F%92%BB;Computer+engineering+Second-year+student+at+Capital+University+%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%8E%93;Making+videos+about+studying+and+helping+others+learn+%F0%9F%8E%A8;Currently+learning+about+data+science!+%F0%9F%92%AD+" alt="Typing SVG" />
+  </a>
+</p>
+
+### About me <picture style="margin-right: 10px;"><img src="/about_me.webp" width="40" alt="about me"></picture>
+
+👩🏻‍💻 Software Engineer sharing about my journey and learning in tech<br>👩🏻‍🎓 Computer engineering Second-year student at Capital University<br>🎨 Making videos about studying and helping others learn<br>🌷 #learninginpublic<br>💭 Currently learning about data science!
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_malakmedht) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/malakmedhat) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@malakmedht) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:eng.malakms@gmail.com) 
