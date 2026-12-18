@@ -28,12 +28,15 @@
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakhub&show_icons=true&theme=catppuccin_mocha&layout=compact&langs_count=8" />
 </a>
 
-
 ## ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ## 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=malakhub&limit=5&theme=nightowl&combine_all_yearly_contributions=true)
 
-[![](https://komarev.com/ghpvc/?username=malakhub&icon=0&color=0)](https://visitcount.itsvg.in)
-
+<p align="center">
+  <picture>
+    <img alt="github-snake" src="https://raw.githubusercontent.com/malakhub/malakhub/refs/heads/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+![snake animation](https://github.com/malakhub/malakhub/blob/output/github-contribution-grid-snake2.svg)
