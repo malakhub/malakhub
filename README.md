@@ -8,8 +8,7 @@
   </a>
 </p>
 
-## About me <picture style="margin-right: 10px; size=50px;"><img src="/about-me.png" width="40" alt="about me"></picture>
-
+## About me 
 👩🏻‍💻 Software Engineer sharing about my journey and learning in tech<br>👩🏻‍🎓 Computer engineering Second-year student at Capital University<br>🎨 Making videos about studying and helping others learn<br>🌷 #learninginpublic<br>💭 Currently learning about data science!
 
 ## 🌐 Socials:
